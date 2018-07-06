@@ -1,0 +1,1 @@
+Participate today and create amazing projects toghether - https://open-source-ideas.github.io/open-source-ideas/
